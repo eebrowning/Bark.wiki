@@ -1,10 +1,7 @@
 
 Include nice screenshots or GIFs to show and demonstrate features of your application
 Include code snippets
-
 Provide instructions
-
-Include list of any third party APIs you used in the project
 
 Bark: https://bark-eeb828.herokuapp.com/
 -
@@ -30,4 +27,8 @@ Reviews
 
 
 Technologies Used
--
+- PostgreSQL(sequelize)
+- Express.js
+- React.js with Redux
+- Node.js
+- Heroku
