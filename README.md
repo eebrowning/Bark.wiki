@@ -17,14 +17,18 @@ The project is primarily built using the following technologies:
 
 
 Screenshots
--
+- splash
+![](https://user-images.githubusercontent.com/51832487/177031135-ac30d5b8-4ea7-46ce-8cd0-baa8bb35c67f.png)
+
 
 Place view
 -
+![](https://user-images.githubusercontent.com/51832487/177031141-66e8456c-05ad-448b-b577-cbec524242f4.png)
 
-Reviews
+
+Form
 -
-
+![](https://user-images.githubusercontent.com/51832487/177031145-ca4e9365-2052-4b20-bcc0-1b365617dd1e.png)
 
 Technologies Used
 - PostgreSQL(sequelize)
